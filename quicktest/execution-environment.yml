@@ -5,7 +5,7 @@ version: 3
 
 images:
   base_image:
-    name: quay.io/rockylinux/rockylinux:9-ubi-micro
+    name: quay.io/rockylinux/rockylinux:9
 
 dependencies:
   galaxy:
@@ -17,4 +17,4 @@ dependencies:
     - git-core [platform:rpm]
 
 options:
-  package_manager_path: /usr/bin/microdnf
+  package_manager_path: /usr/bin/dnf
